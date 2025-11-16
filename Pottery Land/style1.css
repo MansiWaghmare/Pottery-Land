@@ -1,0 +1,16 @@
+#Amenities, #products{
+    font-family: cursive;
+    font-weight: bold;
+}
+
+#Amenities hr, #products hr{
+    height: 4px;                  /* makes it bold */
+    background-color: rgb(65, 38, 3);  /* pure chocolate brown */
+    border: none;                 /* removes default border */
+    flex-grow: 1;                 /* keeps it stretched */
+    margin-left: 1rem;            /* keeps spacing */
+}
+
+.bi-heart-fill{
+    color: rgb(234, 50, 81);
+}

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style1.css">
+    <script src="script1.js"></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="Screenshot_2025-09-20_at_10.30.16_PM-removebg-preview.png" width="30" height="24" alt="logo">Pottery Land</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Classes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Schedule</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Teachers</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact Us</a>
+        </li>
+      </ul>
+      <a href="#" class="nav-link position-relative me-4" style="font-size: 1.1rem;"><i class="bi bi-cart"></i>
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartcount">0</span>
+      </a>
+      <form class="d-flex" role="search" style="gap: 10px;">
+        <div class="position-relative w-100">
+          <input class="form-control pe-5" type="search" placeholder="Search" aria-label="Search"/>
+          <i class="bi bi-search position-absolute top-50 end-0 translate-middle-y me-2"></i>
+        </div>
+        <li class="nav-item dropdown list-unstyled m-0">
+          <a class="nav-link dropdown-toggle p-0" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="font-size: 1.5rem;">
+            <i class="bi bi-person-circle"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">Login</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#registerModal">Register</a></li>
+          </ul>
+        </li>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Molding the earth into art.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Molding the earth into art (1).png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Molding the earth into art (2).png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="container my-4 mt-5">
+  <h2 id="products" class="d-flex align-items-center ms-4 me-4 mb-0">
+  Products 
+  <hr />
+</h2>
+<div class="row">
+  <div class="col-md-3 mb-4 mt-5">
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden h-100 transition-card" style="width: 18rem;">
+      <button class="favbtn btn btn-light rounded-circle position-absolute top-0 end-0 m-2">
+        <i class="favicon bi bi-heart"></i>
+      </button>
+      <img src="dinnerSet.jpeg" class="card-img-top" alt="Ceramic Pottery" style="height: 250px; object-fit: cover;">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bolder">Dinner Set</h5>
+        <h6 class="card-subtitle mb-3 text-muted">Handcrafted with love</h6>
+        <p class="text-success fw-semibold fs-5 mb-3">₹5000</p>
+        <a href="#" class="btn btn-outline-dark px-4 rounded-pill" id="cart">
+          <i class="bi bi-cart-plus me-2"></i>Add to cart
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-4 mt-5">
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden h-100 transition-card" style="width: 18rem;">
+      <button class="favbtn btn btn-light rounded-circle position-absolute top-0 end-0 m-2 shadow-sm">
+        <i class="favicon bi bi-heart"></i>
+      </button>
+      <img src="cup.jpeg" class="card-img-top" alt="Ceramic Pottery" style="height: 250px; object-fit: cover;">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bolder">Cup & Saucer</h5>
+        <h6 class="card-subtitle mb-3 text-muted">Handcrafted with love</h6>
+        <p class="text-success fw-semibold fs-5 mb-3">₹499</p>
+        <a href="#" class="btn btn-outline-dark px-4 rounded-pill" id="cart">
+          <i class="bi bi-cart-plus me-2"></i>Add to cart
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-4 mt-5">
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden h-100 transition-card" style="width: 18rem;">
+      <button class="favbtn btn btn-light rounded-circle position-absolute top-0 end-0 m-2">
+        <i class="favicon bi bi-heart"></i>
+      </button>
+      <img src="bowl.jpeg" class="card-img-top" alt="Ceramic Pottery" style="height: 250px; object-fit: cover;">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bolder">Bowls</h5>
+        <h6 class="card-subtitle mb-3 text-muted">Handcrafted with love</h6>
+        <p class="text-success fw-semibold fs-5 mb-3">₹300</p>
+        <a href="#" class="btn btn-outline-dark px-4 rounded-pill" id="cart">
+          <i class="bi bi-cart-plus me-2"></i>Add to cart
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-4 mt-5">
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden h-100 transition-card" style="width: 18rem;">
+      <button class="favbtn btn btn-light rounded-circle position-absolute top-0 end-0 m-2">
+        <i class="favicon bi bi-heart"></i>
+      </button>
+      <img src="candleHolder.jpeg" class="card-img-top" alt="Ceramic Pottery" style="height: 250px; object-fit: cover;">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bolder">Candle Holder</h5>
+        <h6 class="card-subtitle mb-3 text-muted">Handcrafted with love</h6>
+        <p class="text-success fw-semibold fs-5 mb-3">₹1000</p>
+        <a href="#" class="btn btn-outline-dark px-4 rounded-pill" id="cart">
+          <i class="bi bi-cart-plus me-2"></i>Add to cart
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-3 mb-4 mt-5">
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden h-100 transition-card" style="width: 18rem;">
+      <button class="favbtn btn btn-light rounded-circle position-absolute top-0 end-0 m-2">
+        <i class="favicon bi bi-heart"></i>
+      </button>
+      <img src="teapot.jpeg" class="card-img-top" alt="Ceramic Pottery" style="height: 250px; object-fit: cover;">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bolder">Teapot</h5>
+        <h6 class="card-subtitle mb-3 text-muted">Handcrafted with love</h6>
+        <p class="text-success fw-semibold fs-5 mb-3">₹699</p>
+        <a href="#" class="btn btn-outline-dark px-4 rounded-pill" id="cart">
+          <i class="bi bi-cart-plus me-2"></i>Add to cart
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-4 mt-5">
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden h-100 transition-card" style="width: 18rem;">
+      <button class="favbtn btn btn-light rounded-circle position-absolute top-0 end-0 m-2">
+        <i class="favicon bi bi-heart"></i>
+      </button>
+      <img src="Spoons.jpeg" class="card-img-top" alt="Ceramic Pottery" style="height: 250px; object-fit: cover;">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bolder">Spoons & Ladels</h5>
+        <h6 class="card-subtitle mb-3 text-muted">Handcrafted with love</h6>
+        <p class="text-success fw-semibold fs-5 mb-3">₹1499</p>
+        <a href="#" class="btn btn-outline-dark px-4 rounded-pill" id="cart">
+          <i class="bi bi-cart-plus me-2"></i>Add to cart
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-4 mt-5">
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden h-100 transition-card" style="width: 18rem;">
+      <button class="favbtn btn btn-light rounded-circle position-absolute top-0 end-0 m-2">
+        <i class="favicon bi bi-heart"></i>
+      </button>
+      <img src="Jars.jpeg" class="card-img-top" alt="Ceramic Pottery" style="height: 250px; object-fit: cover;">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bolder">Storage Jars & containers</h5>
+        <h6 class="card-subtitle mb-3 text-muted">Handcrafted with love</h6>
+        <p class="text-success fw-semibold fs-5 mb-3">₹2999</p>
+        <a href="#" class="btn btn-outline-dark px-4 rounded-pill" id="cart">
+          <i class="bi bi-cart-plus me-2"></i>Add to cart
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-4 mt-5">
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden h-100 transition-card" style="width: 18rem;">
+      <button class="favbtn btn btn-light rounded-circle position-absolute top-0 end-0 m-2">
+        <i class="favicon bi bi-heart"></i>
+      </button>
+      <img src="Chopstiks.jpeg" class="card-img-top" alt="Ceramic Pottery" style="height: 250px; object-fit: cover;">
+      <div class="card-body text-center">
+        <h5 class="card-title fw-bolder">Chopsticks & Hashioki</h5>
+        <h6 class="card-subtitle mb-3 text-muted">Handcrafted with love</h6>
+        <p class="text-success fw-semibold fs-5 mb-3">₹1799</p>
+        <a href="#" class="btn btn-outline-dark px-4 rounded-pill" id="cart">
+          <i class="bi bi-cart-plus me-2"></i>Add to cart
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container my-4 mt-5">
+  <h2 id="Amenities" class="d-flex align-items-center ms-4 me-4 mb-0">
+  Amenities 
+  <hr />
+</h2>
+  <div class="row">
+    <div class="col-md-3 mb-4">
+      <div class="card text-center p-3 border-0">
+        <div class="card-body">
+          <i class="bi bi-gift-fill" style="font-size: 3rem;"></i>  <!-- Icon -->
+          <p class="card-text mt-2">Custom gift</p>            <!-- Text -->
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4">
+      <div class="card text-center p-3 border-0">
+        <div class="card-body">
+          <i class="bi bi-bag" style="font-size: 3rem;"></i>  <!-- Icon -->
+          <p class="card-text mt-2">Purchase</p>            <!-- Text -->
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4">
+      <div class="card text-center p-3 h-100 border-0">
+        <div class="card-body d-flex flex-column align-items-center justify-content-center">
+          <!-- <i class="bi bi-gift-fill" style="font-size: 3rem;"></i> -->
+          <i class="fa-solid fa-warehouse" style="font-size: 3rem;"></i>
+          <p class="card-text mt-4 mb-0">Storage</p>            <!-- Text -->
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4">
+      <div class="card text-center p-3 h-100 border-0">
+        <div class="card-body d-flex flex-column align-items-center justify-content-center">
+          <!-- <i class="bi bi-gift-fill" style="font-size: 3rem;"></i> -->
+          <i class="fa-solid fa-desktop" style="font-size: 3rem;"></i>
+          <p class="card-text mt-4 mb-0">Desk</p>            <!-- Text -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-3 mb-4">
+      <div class="card text-center p-3 h-100 border-0">
+        <div class="card-body d-flex flex-column align-items-center justify-content-center">
+          <i class="fa-solid fa-gear" style="font-size: 3rem;"></i> <!-- Icon -->
+          <p class="card-text mt-4 mb-0">Wheel</p>            <!-- Text -->
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4">
+      <div class="card text-center p-3 h-100 border-0">
+        <div class="card-body d-flex flex-column align-items-center justify-content-center">
+          <i class="fa-solid fa-toolbox" style="font-size: 3rem;"></i>  <!-- Icon -->
+          <p class="card-text mt-4 mb-0">Tools</p>            <!-- Text -->
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4">
+      <div class="card text-center p-3 h-100 border-0">
+        <div class="card-body d-flex flex-column align-items-center justify-content-center">
+          <!-- <i class="bi bi-gift-fill" style="font-size: 3rem;"></i> -->
+          <i class="fa-solid fa-chart-area" style="font-size: 3rem;"></i>
+          <p class="card-text mt-4 mb-0">Dry area</p>            <!-- Text -->
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3 mb-4">
+      <div class="card text-center p-3 h-100 border-0">
+        <div class="card-body d-flex flex-column align-items-center justify-content-center">
+          <!-- <i class="bi bi-gift-fill" style="font-size: 3rem;"></i> -->
+          <i class="fa-solid fa-camera" style="font-size: 3rem;"></i>
+          <p class="card-text mt-4 mb-0">Photo Booth</p>            <!-- Text -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Login</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Email address<span class="text-danger">*</span></label>
+            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" required>
+            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+          </div>
+          <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Password<span class="text-danger">*</span></label>
+            <input type="password" class="form-control" id="exampleInputPassword1">
+          </div>
+          <!-- <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">Remember me</label>
+          </div> -->
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+      <!-- <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div> -->
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Register</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Full Name<span class="text-danger">*</span></label>
+            <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" required>
+            <!-- <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div> -->
+          </div>
+          <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Email address<span class="text-danger">*</span></label>
+            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" required>
+            <!-- <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div> -->
+          </div>
+          <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Create Password<span class="text-danger">*</span></label>
+            <input type="password" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" required>
+            <!-- <div id="emailHelp" class="form-text">We'll never share your password with anyone else.</div> -->
+          </div>
+          <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Re-type Password<span class="text-danger">*</span></label>
+            <input type="password" class="form-control" id="exampleInputPassword1" required>
+          </div>
+          <!-- <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">Remember me</label>
+          </div> -->
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+      <!-- <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div> -->
+    </div>
+  </div>
+</div>
+
+<!-- <footer class="text-white py-5" style="background-color: green;">
+    <div class="container-fluid px-0">
+      <div class="row mx-0">
+        
+        
+        <div class="col-md-4 mb-3 ps-4">
+          <h5 class="fw-bold">ITVEDANT EDUCATION PVT LTD.</h5>
+          <p class="mb-1">3rd floor, Korem Mall,</p>
+          <p class="mb-1">Near Toyota Showroom,</p>
+          <p class="mb-1">Road No 22, Wagle Estate</p>
+          <p class="mb-0">Thane-West</p>
+        </div>
+
+        
+        <div class="col-md-4 mb-3 ps-4">
+          <h5 class="fw-bold">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-white">Home</a></li>
+            <li><a href="#" class="text-decoration-none text-white">About Us</a></li>
+            <li><a href="#" class="text-decoration-none text-white">Courses</a></li>
+            <li><a href="#" class="text-decoration-none text-white">Placements</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 mb-3 ps-4">
+          <h5 class="fw-bold" style="color: white;">Connect With Us</h5>
+          <ul class="list-inline">
+            <li class="list-inline-item">
+              <a href="#"><i class="bi bi-facebook fs-4 text-white"></i></a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#"><i class="bi bi-instagram fs-4 text-white"></i></a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#"><i class="bi bi-linkedin fs-4 text-white"></i></a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#"><i class="bi bi-twitter fs-4 text-white"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer> -->
+
+Join for newsletter: <input type="text" id="inputtext" placeholder="Enter email ID" onkeyup="myfunction()">
+<p id="demo"></p>
+
+
+<footer class="text-white py-5" style="background-color: rgb(18, 52, 18); border-top-left-radius: 50px; border-top-right-radius: 50px;">
+  <div class="container-fluid px-0">
+    <div class="row mx-0">
+      
+      <!-- Company Info -->
+      <div class="col-md-4 mb-3 ps-4">
+        <h5 class="fw-bold">POTTERY LAND PVT LTD.</h5>
+        <p class="mb-1">3rd floor, Korem Mall,</p>
+        <p class="mb-1">Near Toyota Showroom,</p>
+        <p class="mb-1">Road No 22, Wagle Estate</p>
+        <p class="mb-0">Thane-West</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-3 ps-4">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-white">Home</a></li>
+          <li><a href="#" class="text-decoration-none text-white">About Us</a></li>
+          <li><a href="#" class="text-decoration-none text-white">Classes</a></li>
+          <li><a href="#" class="text-decoration-none text-white">Products</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-md-4 mb-3 ps-4">
+        <h5 class="fw-bold">Connect With Us</h5>
+        <ul class="list-inline">
+          <li class="list-inline-item">
+            <a href="#"><i class="bi bi-facebook fs-4 text-white"></i></a>
+          </li>
+          <li class="list-inline-item">
+            <a href="#"><i class="bi bi-instagram fs-4 text-white"></i></a>
+          </li>
+          <li class="list-inline-item">
+            <a href="#"><i class="bi bi-linkedin fs-4 text-white"></i></a>
+          </li>
+          <li class="list-inline-item">
+            <a href="#"><i class="bi bi-twitter fs-4 text-white"></i></a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<div class="text-center py-3 text-white" style="background-color: #032; font-size: 0.9rem;">
+  © 2025 Pottery Land Pvt Ltd. All Rights Reserved.
+</div>
+</body>
+</html>
